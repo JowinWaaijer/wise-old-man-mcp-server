@@ -1,0 +1,42 @@
+{
+  "name": "wise-old-man-mcp-server",
+  "version": "1.1.0",
+  "description": "MCP server for the Wise Old Man OSRS player tracker API. Retrieve player stats, track gains, and get efficiency rates for Old School RuneScape.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jowin Waaijer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JowinWaaijer/wise-old-man-mcp-server"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "osrs",
+    "runescape",
+    "wise-old-man",
+    "wom",
+    "oldschool-runescape"
+  ],
+  "bin": {
+    "wise-old-man-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "prepublishOnly": "npm run build",
+    "dev": "tsc --watch"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "@wise-old-man/utils": "^4.0.11",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.7.0"
+  }
+}
